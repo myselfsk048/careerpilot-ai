@@ -34,10 +34,10 @@ Mobile (390 px): ![Mobile](docs/screenshots/11-mobile-dashboard.png)
 ## Architecture
 
 ```
-┌────────────────────────┐   /api/v1 (JSON, httpOnly cookie or Bearer JWT)   ┌───────────────────────────────┐
-│ React 18 + TS + Vite   │ ────────────────────────────────────────────────▶ │ FastAPI                       │
+┌────────────────────────┐   /api/v1 (JSON, httpOnly cookie or Bearer JWT)    ┌───────────────────────────────┐
+│ React 18 + TS + Vite   │ ────────────────────────────────────────────────▶  │ FastAPI                       │
 │ custom design system   │                                                    │  api/      routers (thin)     │
-│ (no UI framework)      │ ◀──────────────────────────────────────────────── │  services/ domain logic       │
+│ (no UI framework)      │ ◀────────────────────────────────────────────────  │  services/ domain logic       │
 └────────────────────────┘                                                    │   resume_analyzer, taxonomy   │
                                                                               │   embeddings, vectors, search │
                                                                               │   matching, skill_gap, rag    │
@@ -185,5 +185,3 @@ bcrypt password hashing; httpOnly + SameSite=Lax session cookie (or Bearer token
 * The rate limiter is in-process memory; use a shared store (e.g. Redis) behind multiple workers. No email verification, password reset or MFA.
 * UI verified in headless Chromium (desktop + 390 px mobile, light + dark). Not tested in Safari/Firefox, no formal accessibility audit.
 
-## Contributing / licence
-MIT - see [LICENSE](LICENSE) (replace `[YOUR NAME]`) and [NOTICE.md](NOTICE.md) for provenance and third-party licences.
