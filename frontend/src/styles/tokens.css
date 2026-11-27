@@ -1,0 +1,45 @@
+:root {
+  --font-display: "Bricolage Grotesque Variable", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Instrument Sans Variable", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, "SF Mono", Menlo, monospace;
+
+  --paper: #f4f2ec; --surface: #ffffff; --surface-2: #faf9f5; --line: #e4e0d4; --line-strong: #cfc9b8;
+  --ink: #0e1b2c; --ink-2: #44546a; --ink-3: #75839a;
+  --brand: #3447f5; --brand-ink: #2434c9; --brand-soft: #e8ebff; --on-brand: #ffffff;
+  --signal: #ff9f1c; --signal-soft: #fff0d6; --signal-ink: #8a5300;
+  --ok: #0f9d58; --ok-soft: #dcf4e6; --ok-ink: #0a6b3b;
+  --bad: #d93a3f; --bad-soft: #fde6e7; --bad-ink: #9d1c21;
+  --rail: #0b1424; --rail-2: #14203a; --rail-ink: #aab7cd; --rail-ink-strong: #ffffff;
+  --shadow-sm: 0 1px 2px rgba(14, 27, 44, 0.06);
+  --shadow: 0 1px 2px rgba(14, 27, 44, 0.05), 0 8px 24px -8px rgba(14, 27, 44, 0.12);
+  --shadow-lg: 0 24px 64px -16px rgba(14, 27, 44, 0.35);
+  --radius: 16px; --radius-sm: 10px; --radius-xs: 7px;
+  --rail-w: 244px;
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --paper: #080e1b; --surface: #0f1829; --surface-2: #0c1423; --line: #1d2a43; --line-strong: #2b3b5b;
+  --ink: #e9eff9; --ink-2: #a5b3c9; --ink-3: #6d7d96;
+  --brand: #7d8cff; --brand-ink: #a2adff; --brand-soft: #19214d; --on-brand: #0a1020;
+  --signal: #ffb347; --signal-soft: #3a2a0c; --signal-ink: #ffd08a;
+  --ok: #3ccf86; --ok-soft: #0f2d20; --ok-ink: #7fe3b0;
+  --bad: #ff6b70; --bad-soft: #35161a; --bad-ink: #ff9ea1;
+  --rail: #060b16; --rail-2: #101a2f;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 24px -8px rgba(0, 0, 0, 0.5);
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #080e1b; --surface: #0f1829; --surface-2: #0c1423; --line: #1d2a43; --line-strong: #2b3b5b;
+    --ink: #e9eff9; --ink-2: #a5b3c9; --ink-3: #6d7d96;
+    --brand: #7d8cff; --brand-ink: #a2adff; --brand-soft: #19214d; --on-brand: #0a1020;
+    --signal: #ffb347; --signal-soft: #3a2a0c; --signal-ink: #ffd08a;
+    --ok: #3ccf86; --ok-soft: #0f2d20; --ok-ink: #7fe3b0;
+    --bad: #ff6b70; --bad-soft: #35161a; --bad-ink: #ff9ea1;
+    --rail: #060b16; --rail-2: #101a2f;
+    color-scheme: dark;
+  }
+}
